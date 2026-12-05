@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="734" height="230" viewBox="0 -54 734 230" role="img" aria-labelledby="title">
+<title id="title">周由世界 · 心动世界杯</title>
+<defs>
+  <!-- Hand-lettered strokes in independent squares let each character sit at a slightly different angle. -->
+  <g id="xin" transform="translate(85 42) rotate(-7 50 50)">
+    <path d="M14 47 Q12 62 5 71 M29 35 C26 53 23 77 38 82 C51 86 69 86 76 77 L82 62 M46 13 Q60 20 63 30 M79 38 Q91 45 96 58"/>
+  </g>
+  <g id="dong" transform="translate(193 33) rotate(3 50 50)">
+    <path d="M10 17 Q24 17 40 13 M5 39 Q23 38 45 34 M28 38 Q21 54 9 70 Q25 68 42 61 M34 51 Q42 58 46 68 M53 32 Q67 31 89 26 Q90 54 81 78 Q76 91 63 80 M71 8 C69 43 64 67 45 85"/>
+  </g>
+  <g id="shi" transform="translate(311 41) rotate(-4 50 50)">
+    <path d="M3 42 Q48 37 96 33 M23 15 Q21 45 20 81 Q54 80 88 75 M46 10 L44 58 Q57 58 69 55 L73 9"/>
+  </g>
+  <g id="jie" transform="translate(418 35) rotate(4 50 50)">
+    <path d="M22 15 L22 47 M22 15 Q50 12 79 13 L75 45 Q50 44 22 47 M48 15 L47 43 M24 31 Q48 28 76 29 M49 47 Q34 62 7 70 M52 48 Q69 59 94 62 M38 66 Q37 80 25 88 M62 65 L61 87"/>
+  </g>
+  <g id="bei" transform="translate(529 32) rotate(-5 50 50)">
+    <path d="M3 37 L43 34 M25 11 Q23 49 22 87 M23 38 Q17 54 4 67 M26 45 L39 55 M46 20 Q65 19 94 16 M74 20 Q64 43 45 59 M70 45 L68 87 M79 44 Q89 49 95 60"/>
+  </g>
+  <g id="brand">
+    <path transform="rotate(-3 50 50)" d="M17 14 Q52 11 82 13 L82 80 Q81 94 70 85 M17 14 Q19 69 9 86 M36 30 L64 29 M50 22 L50 44 M31 46 L69 44 M35 59 L36 75 L64 73 L65 57 Z"/>
+    <path transform="translate(109) rotate(2 50 50)" d="M16 34 Q53 31 82 32 L80 82 Q47 81 17 84 Z M49 11 L48 80 M18 59 L80 56"/>
+    <use xlink:href="#shi" transform="translate(-95 -34)"/>
+    <use xlink:href="#jie" transform="translate(-95 -34)"/>
+  </g>
+  <g id="word"><use xlink:href="#xin"/><use xlink:href="#dong"/><use xlink:href="#shi"/><use xlink:href="#jie"/><use xlink:href="#bei"/></g>
+  <g id="heart"><path d="M0 9 C-6 -2 -22 -1 -22 12 C-22 23 -9 31 0 37 C11 29 24 21 23 10 C22 -2 7 -3 0 9Z"/></g>
+  <path id="star" d="M0 -27 Q5 -11 9 -8 L25 -10 Q27 -9 23 -4 L13 7 L17 23 Q17 27 13 25 L-1 17 L-16 26 Q-20 27 -19 22 L-15 6 L-27 -3 Q-31 -7 -26 -8 L-9 -10 L-4 -26 Q-2 -31 0 -27Z"/>
+</defs>
+<g transform="translate(244 -50) scale(.58)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <use xlink:href="#brand" transform="translate(1 4)" stroke="#85b6d2" stroke-width="20"/>
+  <use xlink:href="#brand" stroke="#fbfdff" stroke-width="20"/>
+  <use xlink:href="#brand" stroke="#327ba7" stroke-width="10"/>
+</g>
+<!-- The lower rim gives each die-cut a paper edge. -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <use xlink:href="#word" stroke="#85b6d2" stroke-width="22" transform="translate(1 4)"/>
+  <use xlink:href="#word" stroke="#fbfdff" stroke-width="22"/>
+  <g stroke="#2c648f" stroke-width="12"><use xlink:href="#xin"/><use xlink:href="#dong"/></g>
+  <g stroke="#327ba7" stroke-width="11.5"><use xlink:href="#shi"/><use xlink:href="#jie"/><use xlink:href="#bei"/></g>
+</g>
+<g transform="translate(54 58) rotate(-22)" stroke-linejoin="round">
+  <use xlink:href="#heart" transform="translate(0 3)" stroke="#91bcd4" stroke-width="10"/>
+  <use xlink:href="#heart" stroke="white" stroke-width="10" fill="#85d4f4"/>
+  <use xlink:href="#heart" stroke="#569bbc" stroke-width="1.8" fill="#85d4f4"/>
+  <path d="M-16 11 Q-15 6 -10 6" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(674 65) rotate(17)" stroke-linejoin="round">
+  <use xlink:href="#star" transform="translate(0 3)" stroke="#91bcd4" stroke-width="9"/>
+  <use xlink:href="#star" stroke="white" stroke-width="9" fill="#ffe39e"/>
+  <use xlink:href="#star" stroke="#c39b58" stroke-width="1.8" fill="#ffe39e"/>
+</g>
+<path d="M83 39 l-5 -9 M93 35 l2 -10 M651 106 l6 7 M666 99 l7 2" fill="none" stroke="#80acc7" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

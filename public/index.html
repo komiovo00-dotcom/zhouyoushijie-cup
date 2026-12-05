@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>周由世界 · 心动世界杯</title><link rel="stylesheet" href="style.css"><script defer src="clips.js"></script><script defer src="poster-thumbs.js"></script><script defer src="route.js"></script><script defer src="bracket.js"></script><script defer src="stats.js"></script><script defer src="game.js"></script></head><body><header><button id="reset" aria-haspopup="dialog" hidden>重置进度</button><button id="rules">玩法说明</button></header><main>
+<section id="home">
+  <div class="cover"><div class="copy">
+    <div class="mono eyebrow">MOMENT ARCHIVE &nbsp; / &nbsp; 2023—2026</div>
+    <h1 class="cover-title"><img src="media/title.svg" alt="周由世界 · 心动世界杯" width="734" height="230"></h1>
+    <p class="cover-question">32 个名场面，哪一幕最让你心动？</p>
+    <button class="primary" id="start">开始二选一</button>
+  </div></div>
+  <div class="ticket">
+    <div><small>入围瞬间</small><strong>32 <i>个</i></strong></div>
+    <div><small>每局选择</small><strong>34–35 <i>次</i></strong></div>
+  </div>
+</section>
+<section id="battle" hidden><div class="roundline"><span id="stage"></span><button id="pause">保存并退出</button></div><progress id="progress" max="35" value="0"></progress><h2 id="prompt" tabindex="-1">哪一幕更让你心动？</h2><div class="pair" id="pair"></div><p class="hint" id="count"></p></section>
+<section id="result" hidden aria-labelledby="championTitle">
+  <div class="award-heart" aria-hidden="true">🩵</div>
+  <h2 id="championTitle"></h2>
+  <p id="dedication">虽然冠军只有一个，但相信你的心动瞬间里有很多个。</p>
+  <details id="routeDetails">
+    <summary>本局完整晋级图</summary>
+    <img id="routeImage" alt="">
+  </details>
+  <div class="result-actions">
+    <a id="saveRoute" class="primary" download>保存晋级图</a>
+    <button id="again">再玩一局</button>
+  </div>
+</section></main>
+<dialog id="resetDialog" aria-labelledby="resetTitle" aria-describedby="resetMessage">
+  <h2 id="resetTitle">重新开始这一局？</h2>
+  <p id="resetMessage">本局选择记录会被清除，32 个片段将重新随机配对。</p>
+  <div class="result-actions">
+    <button id="cancelReset" autofocus>取消</button>
+    <button id="confirmReset" class="primary">重置并重新抽签</button>
+  </div>
+</dialog>
+<dialog id="dialog"><h2>怎么玩</h2><p>每组挑一个更喜欢的瞬间。点击视频可以播放或开声音，点击「选这一幕」才算投票。</p><p>32 强到四强，每场胜者晋级。进入四强后，每个片段累计输两场才出局。如果败者组冠军赢下首场总决赛，就会加赛一场。</p><p>一局共 34–35 次选择。进度保存在当前浏览器。在线版会匿名记录对阵与选择，用于统计胜率和冠军次数。</p><button id="close" class="primary">知道了</button></dialog></body></html>

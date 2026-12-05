@@ -1,0 +1,24 @@
+services:
+  app:
+    build: .
+    environment:
+      PUBLIC_ORIGIN: "https://${SITE_DOMAIN:?Set SITE_DOMAIN in .env}"
+    volumes:
+      - games-data:/data
+    restart: unless-stopped
+  caddy:
+    image: caddy:2-alpine
+    environment:
+      SITE_DOMAIN: "${SITE_DOMAIN:?Set SITE_DOMAIN in .env}"
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    restart: unless-stopped
+volumes:
+  games-data:
+  caddy-data:
+  caddy-config:
